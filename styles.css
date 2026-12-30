@@ -271,10 +271,48 @@ h1, h2 {
   font-size: .72rem;
 }
 
-.footer-meta { display: flex; gap: 1.75rem; }
+.footer-meta { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; }
 .footer-meta a:hover { color: var(--aqua-dark); }
 .site-footer p { margin: 0; text-align: right; }
 .footer-wordmark { color: var(--ink); font-size: .95rem; }
+
+/* ExamJojo privacy policy */
+.privacy-page {
+  padding: clamp(3rem, 8vw, 7rem) var(--page-pad);
+  border-bottom: 1px solid var(--line);
+}
+
+.privacy-policy {
+  max-width: 44rem;
+  margin: 0 auto;
+  color: #3e433f;
+  line-height: 1.85;
+}
+
+.privacy-heading { margin-bottom: 2rem; }
+.privacy-heading h1 {
+  margin-bottom: .75rem;
+  color: var(--ink);
+  font-size: clamp(2rem, 6vw, 4rem);
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+
+.privacy-heading p { color: var(--muted); }
+.privacy-policy section { margin-top: 2rem; }
+.privacy-policy h2 {
+  margin-bottom: .65rem;
+  color: var(--ink);
+  font: 600 1.25rem/1.4 var(--sans);
+  letter-spacing: normal;
+}
+.privacy-policy p:last-child { margin-bottom: 0; }
+.privacy-policy a {
+  color: var(--aqua-dark);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
 
 /* Interior pages */
 .page-hero {
