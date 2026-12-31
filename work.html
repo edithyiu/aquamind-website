@@ -13,10 +13,10 @@
   <script src="script.js" defer></script>
   <style>
     .examjojo-feature {grid-column:2/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;margin-top:.5rem}
-    .examjojo-brand-panel {min-height:16rem;display:grid;place-content:center;gap:.5rem;text-align:center;background:#10254b;color:white;padding:1.75rem;border-radius:2px}
+    .examjojo-brand-panel {min-height:16rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem;text-align:center;background:#fff;color:#10254b;padding:1.75rem;border:1px solid #e3e7ec;border-radius:2px}.examjojo-brand-panel img{display:block;width:100%;max-width:330px;height:clamp(72px,15vw,110px);object-fit:cover;object-position:center}
     .examjojo-brand-name {font-size:clamp(2.3rem,5vw,4.5rem);font-weight:600;letter-spacing:-.075em;line-height:1.1;margin:0}
     .examjojo-brand-name span {color:#ffd43b}
-    .examjojo-brand-panel p:last-child {margin:0;color:#e9edf6;font-size:.95rem}
+    .examjojo-brand-panel p:last-child {margin:0;color:#59647a;font-size:.95rem}
     .examjojo-feature-copy h3 {font-size:1.7rem;letter-spacing:-.035em;margin:0 0 .75rem}
     .examjojo-feature-copy p {color:var(--muted);margin:0 0 1.2rem}
     @media(max-width:680px){.examjojo-feature{grid-column:1/-1;grid-template-columns:1fr;gap:1.5rem;margin-top:1rem}.examjojo-brand-panel{min-height:12rem}}
@@ -56,7 +56,7 @@
         <span class="work-mark" aria-hidden="true"></span>
         <div class="examjojo-feature">
           <div class="examjojo-brand-panel" aria-label="ExamJojo">
-            <p class="examjojo-brand-name">Exam<span>Jojo</span></p>
+            <img src="examjojo/assets/examjojo-series-logo.png" alt="ExamJojo" width="1254" height="1254">
             <p>Exam prep, made simple.</p>
           </div>
           <div class="examjojo-feature-copy">
@@ -98,3 +98,4 @@
   </footer>
 </body>
 </html>
+
